@@ -1,5 +1,3 @@
-# 🛡️ NATO UNCLASSIFIED
-
 ## 🎯 Objective
 
 ### Implement Test Coverage
